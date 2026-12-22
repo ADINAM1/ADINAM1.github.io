@@ -1,1393 +1,804 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <title>Adithya Nambiar | Data Analyst & Business Analytics Professional | Rochester, NY</title>
-    <meta name="description" content="MS Business Analytics professional with 3+ years experience in data analytics, Salesforce development, and strategic consulting. 7x Salesforce certified.">
-    <meta name="keywords" content="Data Analyst, Business Analyst, Consultant, Salesforce Developer, Business Analytics, Python, SQL, Tableau, Power BI, Rochester NY, Simon Business School">
-    <meta name="author" content="Adithya Nambiar">
-    <meta name="robots" content="index, follow">
-    
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Adithya Nambiar | Data Analyst & Consultant">
-    <meta property="og:description" content="MS Business Analytics professional with expertise in data analytics, Salesforce, and strategic consulting.">
-    
-    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
-    
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'GA_MEASUREMENT_ID');
-    </script>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --primary-color: #667eea;
-            --secondary-color: #764ba2;
-            --text-color: #333;
-            --bg-color: #f8f9fa;
-            --card-bg: white;
-            --shadow: rgba(0,0,0,0.1);
-        }
-
-        [data-theme="dark"] {
-            --primary-color: #7c9aff;
-            --secondary-color: #9a6cc4;
-            --text-color: #e0e0e0;
-            --bg-color: #1a1a2e;
-            --card-bg: #16213e;
-            --shadow: rgba(0,0,0,0.4);
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            transition: background-color 0.3s, color 0.3s;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* Theme Toggle */
-        .theme-toggle {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            z-index: 1000;
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            border: none;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            cursor: pointer;
-            font-size: 1.5rem;
-            box-shadow: 0 5px 20px var(--shadow);
-            transition: transform 0.3s;
-        }
-
-        .theme-toggle:hover {
-            transform: scale(1.1);
-        }
-
-        /* Header */
-        header {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            padding: 1rem 0;
-            position: sticky;
-            top: 0;
-            z-index: 999;
-            box-shadow: 0 2px 10px var(--shadow);
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        .logo {
-            font-size: 1.5rem;
-            font-weight: bold;
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 1.5rem;
-        }
-
-        .nav-links a {
-            color: white;
-            text-decoration: none;
-            transition: opacity 0.3s;
-            font-weight: 500;
-        }
-
-        .nav-links a:hover {
-            opacity: 0.8;
-        }
-
-        /* Progress Bar */
-        .progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
-            z-index: 1001;
-            transition: width 0.1s;
-        }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            padding: 4rem 0;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-        }
-
-        .hero .subtitle {
-            font-size: 1.3rem;
-            margin-bottom: 1rem;
-            opacity: 0.95;
-        }
-
-        .hero p {
-            font-size: 1.1rem;
-            max-width: 800px;
-            margin: 0 auto 2rem;
-            opacity: 0.9;
-        }
-
-        .cta-buttons {
-            display: flex;
-            gap: 1rem;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 0.8rem 2rem;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s;
-            display: inline-block;
-            cursor: pointer;
-            border: none;
-            font-size: 1rem;
-        }
-
-        .btn-primary {
-            background: white;
-            color: var(--primary-color);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: white;
-            border: 2px solid white;
-        }
-
-        .btn-secondary:hover {
-            background: white;
-            color: var(--primary-color);
-        }
-
-        .btn-download {
-            background: linear-gradient(135deg, #48bb78, #38a169);
-            color: white;
-        }
-
-        .btn-download:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(72, 187, 120, 0.4);
-        }
-
-        /* Section Styling */
-        section {
-            padding: 4rem 0;
-        }
-
-        section:nth-child(even) {
-            background-color: var(--card-bg);
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
-            color: var(--primary-color);
-            position: relative;
-            display: inline-block;
-            left: 50%;
-            transform: translateX(-50%);
-        }
-
-        .section-title::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80px;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
-            border-radius: 2px;
-        }
-
-        /* About Section */
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 2fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        .profile-image {
-            width: 280px;
-            height: 280px;
-            border-radius: 50%;
-            margin: 0 auto;
-            box-shadow: 0 10px 30px var(--shadow);
-            overflow: hidden;
-            border: 5px solid white;
-            transition: transform 0.3s;
-        }
-
-        .profile-image:hover {
-            transform: scale(1.05);
-        }
-        
-        .profile-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .about-text h3 {
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-            font-size: 1.5rem;
-        }
-
-        .about-text p {
-            margin-bottom: 1rem;
-            color: var(--text-color);
-        }
-
-        .stats {
-            display: flex;
-            gap: 2rem;
-            margin-top: 2rem;
-            flex-wrap: wrap;
-        }
-
-        .stat-item {
-            text-align: center;
-            padding: 1rem;
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            border-radius: 10px;
-            color: white;
-            flex: 1;
-            min-width: 120px;
-            transition: transform 0.3s;
-        }
-
-        .stat-item:hover {
-            transform: translateY(-5px);
-        }
-
-        .stat-number {
-            font-size: 2rem;
-            font-weight: bold;
-        }
-
-        .stat-label {
-            font-size: 0.9rem;
-            opacity: 0.9;
-        }
-
-        /* Projects Section */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
-        }
-
-        .project-card {
-            background: var(--card-bg);
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px var(--shadow);
-            transition: transform 0.3s, box-shadow 0.3s;
-            border-top: 4px solid var(--primary-color);
-        }
-
-        .project-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 30px var(--shadow);
-        }
-
-        .project-header {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            padding: 1.5rem;
-        }
-
-        .project-header h3 {
-            margin-bottom: 0.5rem;
-            font-size: 1.4rem;
-        }
-
-        .project-header .project-type {
-            font-size: 0.9rem;
-            opacity: 0.9;
-        }
-
-        .project-content {
-            padding: 1.5rem;
-        }
-
-        .project-content p {
-            margin-bottom: 1rem;
-            color: var(--text-color);
-        }
-
-        .project-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin: 1rem 0;
-        }
-
-        .project-tag {
-            background: var(--bg-color);
-            padding: 0.3rem 0.8rem;
-            border-radius: 15px;
-            font-size: 0.85rem;
-            color: var(--primary-color);
-            border: 1px solid var(--primary-color);
-        }
-
-        .project-highlights {
-            margin: 1rem 0;
-        }
-
-        .project-highlights h4 {
-            color: var(--primary-color);
-            margin-bottom: 0.5rem;
-            font-size: 1rem;
-        }
-
-        .project-highlights ul {
-            margin-left: 1.5rem;
-        }
-
-        .project-highlights li {
-            margin-bottom: 0.3rem;
-            color: var(--text-color);
-            font-size: 0.95rem;
-        }
-
-        /* Timeline */
-        .timeline {
-            position: relative;
-            padding-left: 30px;
-        }
-
-        .timeline::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            bottom: 0;
-            width: 3px;
-            background: linear-gradient(180deg, var(--primary-color), var(--secondary-color));
-        }
-
-        .timeline-item {
-            position: relative;
-            margin-bottom: 3rem;
-            padding-left: 30px;
-        }
-
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: -36px;
-            top: 0;
-            width: 15px;
-            height: 15px;
-            border-radius: 50%;
-            background: var(--primary-color);
-            border: 3px solid var(--card-bg);
-            box-shadow: 0 0 0 3px var(--primary-color);
-        }
-
-        .timeline-content {
-            background: var(--card-bg);
-            padding: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 3px 10px var(--shadow);
-            transition: transform 0.3s;
-        }
-
-        .timeline-content:hover {
-            transform: translateX(10px);
-        }
-
-        .timeline-content h3 {
-            color: var(--primary-color);
-            margin-bottom: 0.5rem;
-        }
-
-        .timeline-content .company {
-            font-weight: 600;
-            color: var(--secondary-color);
-            margin-bottom: 0.5rem;
-        }
-
-        .timeline-content .date {
-            color: #777;
-            font-size: 0.9rem;
-            margin-bottom: 1rem;
-        }
-
-        .timeline-content ul {
-            margin-left: 1.5rem;
-        }
-
-        .timeline-content li {
-            margin-bottom: 0.5rem;
-            color: var(--text-color);
-        }
-
-        /* Education */
-        .education-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .education-card {
-            background: var(--card-bg);
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 3px 10px var(--shadow);
-            transition: transform 0.3s;
-            border-top: 4px solid var(--primary-color);
-        }
-
-        .education-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .education-card h3 {
-            color: var(--primary-color);
-            margin-bottom: 0.5rem;
-        }
-
-        .education-card .school {
-            font-weight: 600;
-            color: var(--secondary-color);
-            margin-bottom: 0.5rem;
-        }
-
-        .education-card .date {
-            color: #777;
-            font-size: 0.9rem;
-            margin-bottom: 1rem;
-        }
-
-        .education-card ul {
-            margin-left: 1.5rem;
-        }
-
-        .education-card li {
-            margin-bottom: 0.5rem;
-            color: var(--text-color);
-        }
-
-        /* Skills */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-        }
-
-        .skill-category {
-            background: var(--card-bg);
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 3px 10px var(--shadow);
-            transition: transform 0.3s;
-        }
-
-        .skill-category:hover {
-            transform: translateY(-5px);
-        }
-
-        .skill-category h3 {
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .skill-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .skill-tag {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            transition: transform 0.3s;
-        }
-
-        .skill-tag:hover {
-            transform: scale(1.1);
-        }
-
-        /* Certifications */
-        .cert-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .cert-badge {
-            background: var(--card-bg);
-            padding: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 3px 10px var(--shadow);
-            text-align: center;
-            transition: transform 0.3s;
-        }
-
-        .cert-badge:hover {
-            transform: scale(1.05);
-        }
-
-        .cert-badge .icon {
-            font-size: 2rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .cert-badge h4 {
-            color: var(--primary-color);
-            font-size: 0.95rem;
-        }
-
-        /* Contact Section */
-        .contact-content {
-            text-align: center;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        .contact-links {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            margin-top: 2rem;
-            flex-wrap: wrap;
-        }
-
-        .contact-link {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 0.5rem;
-            text-decoration: none;
-            color: var(--primary-color);
-            transition: transform 0.3s;
-        }
-
-        .contact-link:hover {
-            transform: translateY(-10px);
-        }
-
-        .contact-link .icon {
-            font-size: 2rem;
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: transform 0.3s;
-        }
-
-        .contact-link:hover .icon {
-            transform: rotate(360deg);
-        }
-
-        /* Footer */
-        footer {
-            background: #2c3e50;
-            color: white;
-            text-align: center;
-            padding: 2rem 0;
-        }
-
-        /* Back to Top */
-        .back-to-top {
-            position: fixed;
-            bottom: 100px;
-            right: 30px;
-            background: var(--primary-color);
-            color: white;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            opacity: 0;
-            transition: opacity 0.3s, transform 0.3s;
-            z-index: 999;
-        }
-
-        .back-to-top.visible {
-            opacity: 1;
-        }
-
-        .back-to-top:hover {
-            transform: translateY(-5px);
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .about-content {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-
-            .nav-links {
-                gap: 1rem;
-                font-size: 0.85rem;
-            }
-
-            .section-title {
-                font-size: 2rem;
-            }
-
-            .profile-image {
-                width: 220px;
-                height: 220px;
-            }
-
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adithya Nambiar | Salesforce Developer</title>
+<meta name="description" content="7x certified Salesforce developer in Rochester, NY. Builds with Apex, Lightning Web Components, Flow and Agentforce. Experience at Kidango and Accenture.">
+<meta name="author" content="Adithya Nambiar">
+<link rel="canonical" href="https://adinam1.github.io/">
+
+<!-- What LinkedIn and other sites show when the link is shared -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adinam1.github.io/">
+<meta property="og:title" content="Adithya Nambiar | Salesforce Developer">
+<meta property="og:description" content="7x certified. Builds with Apex, Lightning Web Components, Flow and Agentforce. Experience at Kidango and Accenture.">
+<meta property="og:image" content="https://adinam1.github.io/images/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Adithya Nambiar, Salesforce developer, with seven Salesforce certification badges">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="theme-color" content="#00b0f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a4a86" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@300..900&display=swap">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Adithya Nambiar",
+  "jobTitle": "Salesforce Developer",
+  "url": "https://adinam1.github.io/",
+  "image": "https://adinam1.github.io/images/profile.jpg",
+  "email": "mailto:adithyanam23@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Rochester", "addressRegion": "NY", "addressCountry": "US" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Simon Business School, University of Rochester" },
+    { "@type": "CollegeOrUniversity", "name": "KJ Somaiya College of Engineering" }
+  ],
+  "knowsAbout": ["Salesforce", "Apex", "Lightning Web Components", "Agentforce", "Nonprofit Success Pack"],
+  "sameAs": [
+    "https://www.linkedin.com/in/adithya-s-nambiar",
+    "https://github.com/ADINAM1",
+    "https://www.salesforce.com/trailblazer/adinam"
+  ]
+}
+</script>
+
+<script>
+  // Apply the saved theme before the first paint, and mark that scripts can run.
+  document.documentElement.classList.add('js');
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+  } catch (e) {}
+</script>
+
+<style>
+/* Colours come from the résumé (sky blue) and the Salesforce badges (indigo, lavender, yellow). */
+:root {
+  color-scheme: light;
+  --page: #fff;
+  --ink: #170c47;
+  --text: #37305e;
+  --muted: #625c84;
+  --line: #dcd9ea;
+  --tint: #e4f5fd;
+  --link: #2a13a0;
+  --sky: #00b0f0;
+  --accent: #00b0f0;
+  --sky-far: #86d9f8;
+  --on-sky: #170c47;
+  --btn: #250f8c;
+  --btn-ink: #fff;
+  --band: #250f8c;
+  --band-lane: #3219a3;
+  --yellow: #ffb81c;
+  --lavender: #b3a8fa;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0f0933;
+    --ink: #fff;
+    --text: #d6d1ef;
+    --muted: #a8a1cf;
+    --line: #342b68;
+    --tint: #1d1450;
+    --link: #8fdcfa;
+    --sky: #0a4a86;
+    --accent: #35c2ff;
+    --sky-far: #0c3a74;
+    --on-sky: #fff;
+    --btn: #fff;
+    --btn-ink: #170c47;
+    --band: #1d0d70;
+    --band-lane: #2a178a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0f0933;
+  --ink: #fff;
+  --text: #d6d1ef;
+  --muted: #a8a1cf;
+  --line: #342b68;
+  --tint: #1d1450;
+  --link: #8fdcfa;
+  --sky: #0a4a86;
+  --accent: #35c2ff;
+  --sky-far: #0c3a74;
+  --on-sky: #fff;
+  --btn: #fff;
+  --btn-ink: #170c47;
+  --band: #1d0d70;
+  --band-lane: #2a178a;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html { scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
+body {
+  font: 400 1.0625rem/1.6 Chivo, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--page);
+  overflow-x: clip;
+}
+.wrap { width: min(72.5rem, 100% - 2.5rem); margin-inline: auto; }
+section { padding-block: clamp(3.5rem, 7vw, 6rem); }
+
+h1, h2, h3, h4 { color: var(--ink); line-height: 1.12; text-wrap: balance; }
+h2 { font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.1rem); font-weight: 900; letter-spacing: -.018em; margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem); }
+h3 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.75rem); font-weight: 800; letter-spacing: -.01em; }
+h4 { font-size: 1.1875rem; font-weight: 700; line-height: 1.25; }
+p { text-wrap: pretty; }
+ul, ol { padding: 0; list-style: none; }
+b, strong { font-weight: 700; color: var(--ink); }
+
+a { color: var(--link); text-decoration: underline 2px var(--accent); text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 20; padding: .6rem 1rem; background: var(--btn); color: var(--btn-ink); }
+.skip:focus { top: .75rem; }
+
+/* Header */
+.bar { position: sticky; top: 0; z-index: 10; background: var(--sky); color: var(--on-sky); }
+.bar .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 4rem; }
+.bar a { color: inherit; text-decoration: none; }
+.home { font-weight: 800; font-size: 1.125rem; margin-right: auto; padding-block: .6rem; white-space: nowrap; }
+.nav { display: flex; gap: .25rem; }
+.nav a { display: block; padding: .6rem .7rem; font-weight: 500; white-space: nowrap; }
+.nav a:hover, .home:hover { text-decoration: underline 2px; text-underline-offset: .3em; }
+.icon { display: none; }
+.js .icon { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.icon:hover { background: color-mix(in srgb, currentColor 14%, transparent); }
+.icon svg { width: 1.375rem; height: 1.375rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.menu { display: none; }
+#theme { order: 1; }
+
+/* Hero */
+.hero { position: relative; background: var(--sky); color: var(--on-sky); padding-block: clamp(1.5rem, 4vw, 3.5rem) clamp(6.5rem, 12vw, 9.5rem); overflow: hidden; }
+.hero .wrap { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem clamp(2rem, 6vw, 6rem); align-items: center; }
+/* Name and role are sized to the same width, and to the room beside the photo. */
+.hero h1 { color: inherit; font-size: min(5.6rem, (70vw - 2.5rem) / 8.1); font-weight: 900; line-height: 1; letter-spacing: -.028em; }
+.hero h1 span { display: block; margin-top: .06em; font-size: .835em; font-weight: 300; letter-spacing: -.035em; }
+.pitch { margin-top: 1.5rem; max-width: 37rem; font-size: clamp(1.375rem, 1.1rem + 1vw, 1.75rem); font-weight: 600; line-height: 1.28; letter-spacing: -.01em; text-wrap: balance; }
+.lead { margin-top: .85rem; max-width: 37rem; font-size: clamp(1.0625rem, 1rem + .25vw, 1.1875rem); line-height: 1.55; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 1.75rem; }
+.btn { display: inline-flex; align-items: center; min-height: 3.125rem; padding: .7rem 1.4rem; border-radius: .5rem; background: var(--btn); color: var(--btn-ink); font-weight: 700; text-decoration: none; }
+.btn:hover { background: color-mix(in srgb, var(--btn) 86%, var(--sky)); }
+.btn.line { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.btn.line:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
+.hero .plain { color: inherit; font-weight: 700; text-decoration-color: currentColor; padding-block: .6rem; }
+.badges { display: flex; flex-wrap: wrap; gap: .625rem; margin-top: 2.25rem; }
+.badges img { display: block; width: 4.75rem; height: 4.75rem; }
+.verify { margin-top: .75rem; font-weight: 500; }
+.verify a { color: inherit; text-decoration-color: currentColor; white-space: nowrap; }
+.portrait { align-self: end; width: clamp(13rem, 24vw, 19rem); height: auto; border-radius: 50%; border: .5rem solid #fff; }
+.clouds { position: absolute; z-index: 1; inset: auto 0 -1px; width: 100%; height: clamp(8rem, 17vw, 14rem); overflow: visible; }
+.clouds .far { fill: var(--sky-far); }
+.clouds .near { fill: var(--page); }
+
+/* Experience */
+.job { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 1.25rem clamp(2rem, 5vw, 4.5rem); padding-block: clamp(2rem, 4vw, 3rem); border-top: 1px solid var(--line); }
+.job:first-of-type { border-top: 0; padding-top: 0; }
+.job:last-of-type { padding-bottom: 0; }
+.role { margin-top: .75rem; line-height: 1.45; }
+.role b { display: block; }
+.role span { color: var(--muted); }
+.intro { font-size: 1.1875rem; line-height: 1.5; color: var(--ink); max-width: 44rem; }
+.wins { margin-top: 2rem; display: grid; gap: 2rem; }
+.wins li { display: grid; grid-template-columns: 12.25rem minmax(0, 1fr); gap: .5rem 1.75rem; }
+.fig { color: var(--ink); font-weight: 300; font-size: 2.75rem; line-height: 1; letter-spacing: -.035em; white-space: nowrap; }
+.fig small { display: block; margin-top: .4rem; font-size: .9375rem; font-weight: 400; line-height: 1.35; letter-spacing: 0; color: var(--muted); white-space: normal; }
+.wins h4 + p { margin-top: .35rem; max-width: 38rem; }
+.with { margin-top: .5rem; font-size: .9375rem; color: var(--muted); }
+.points { display: grid; gap: .6rem; margin-top: 1rem; max-width: 44rem; }
+.points li { position: relative; padding-left: 1.4rem; }
+.points li::before { content: ""; position: absolute; left: 0; top: .62em; width: .5rem; height: .5rem; border-radius: 50%; background: var(--accent); }
+.intro + .points { margin-top: 1.25rem; }
+.job > .points { margin-top: .2rem; align-content: start; }
+
+/* Agentforce project */
+.band { background: var(--band); color: #dcd6fb; }
+.band h2, .band h3, .band b, .band legend { color: #fff; }
+.band a:not(.btn) { color: #fff; }
+.band .btn { background: #fff; color: #170c47; }
+.band .btn:hover { background: #d9f3fe; }
+.band h3 + p { margin-top: .75rem; max-width: 46rem; font-size: 1.1875rem; line-height: 1.5; }
+.ask { border: 0; padding: 0; margin-top: 2.5rem; min-width: 0; }
+.ask legend { padding: 0; font-weight: 700; font-size: 1.1875rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .625rem; margin-top: .9rem; }
+.chips input { position: absolute; opacity: 0; pointer-events: none; }
+.chips label { display: block; padding: .7rem 1.1rem; border-radius: 1.25rem 1.25rem 1.25rem .3rem; box-shadow: inset 0 0 0 2px #7a68dd; color: #fff; line-height: 1.35; cursor: pointer; }
+.chips label:hover { box-shadow: inset 0 0 0 2px #fff; }
+.chips input:checked + label { background: #fff; color: #170c47; font-weight: 700; box-shadow: none; }
+.chips input:focus-visible + label { outline: 3px solid #fff; outline-offset: 3px; }
+.flows { margin-top: 1.5rem; }
+.flow { display: none; }
+.trace:has(#r1:checked) #f1, .trace:has(#r2:checked) #f2, .trace:has(#r3:checked) #f3, .trace:has(#r4:checked) #f4 { display: grid; }
+.step { color: #170c47; padding: .75rem .85rem; border-radius: .5rem; font-size: .9688rem; line-height: 1.38; }
+.step b { display: block; color: inherit; font-weight: 800; }
+.agent { background: #4fcbf7; }
+.apex { background: #fff; }
+.flowt { background: var(--lavender); }
+.person { background: var(--yellow); }
+.lanes { display: none; }
+.after { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2.5rem; margin-top: 2rem; }
+.after p { max-width: 46rem; }
+
+@media (min-width: 60rem) {
+  .flows { position: relative; display: grid; grid-template-columns: 6rem minmax(0, 1fr); grid-template-rows: repeat(4, minmax(6.75rem, auto)); row-gap: .375rem; }
+  .lanes { display: grid; grid-area: 1 / 1 / -1 / -1; grid-template-rows: subgrid; }
+  .lanes span { display: flex; align-items: center; padding-left: 1.1rem; border-radius: .625rem; background: var(--band-lane); color: #fff; font-weight: 700; }
+  .flow { position: relative; grid-area: 1 / 2 / -1 / 3; grid-template-rows: subgrid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); column-gap: 2rem; padding-inline: .5rem 1rem; }
+  .step { align-self: center; grid-column: var(--i); margin-block: .5rem; max-width: 17rem; z-index: 1; }
+  .step b { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .agent { grid-row: 1; } .apex { grid-row: 2; } .flowt { grid-row: 3; } .person { grid-row: 4; }
+}
+@media (min-width: 60rem) and (max-width: 74.99rem) {
+  .flow { column-gap: 1.75rem; }
+  .step { padding-inline: .6rem; font-size: .9375rem; }
+}
+.wires { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.wires path { fill: none; stroke: #fff; stroke-width: 2; }
+.wires .tip { fill: #fff; stroke: none; }
+@media (max-width: 59.99rem) {
+  .trace .flow { gap: 1.25rem; }
+  .step { position: relative; }
+  .step + .step::before { content: ""; position: absolute; left: 1.4rem; top: -1.25rem; height: 1.25rem; border-left: 2px solid #fff; }
+  .wires { display: none; }
+}
+
+/* Waitlist project */
+.work { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2rem clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.work h3 + p { margin-top: .75rem; }
+.work .btn { margin-top: 1.5rem; }
+.board { background: var(--tint); border-radius: 1rem; padding: clamp(1.1rem, 2.6vw, 1.75rem); }
+.board header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; }
+.seats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .625rem; margin-top: .5rem; }
+.seats li { min-height: 6.25rem; padding: .7rem .75rem; border-radius: .5rem; background: var(--sky); color: var(--on-sky); font-size: .9375rem; line-height: 1.35; display: flex; flex-direction: column; justify-content: space-between; }
+.seats b { color: inherit; }
+.seats .offered { background: var(--yellow); color: #170c47; }
+.seats .open { background: none; color: var(--muted); box-shadow: inset 0 0 0 2px var(--line); }
+.queue { margin-top: 1.25rem; }
+.queue ol { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin-top: .25rem; counter-reset: q; }
+.queue li { counter-increment: q; }
+.queue li::before { content: counter(q) ". "; color: var(--muted); }
+.queue .none::before { content: ""; }
+.log { margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); color: var(--ink); min-height: 4.6rem; }
+.moves { display: none; }
+.js .moves { display: flex; flex-wrap: wrap; gap: .625rem; margin-top: 1rem; }
+.moves button { min-height: 2.75rem; padding: .5rem 1rem; border: 0; border-radius: .5rem; background: var(--btn); color: var(--btn-ink); font: inherit; font-weight: 700; font-size: .9688rem; cursor: pointer; }
+.moves button:hover { background: color-mix(in srgb, var(--btn) 86%, var(--sky)); }
+.moves button:disabled { background: none; color: var(--muted); box-shadow: inset 0 0 0 2px var(--line); cursor: default; }
+.reset { display: none; }
+.js .reset { display: block; padding: .5rem 0; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 700; text-decoration: underline 2px var(--accent); text-underline-offset: .22em; cursor: pointer; }
+.note { margin-top: .75rem; font-size: .9375rem; color: var(--muted); }
+
+/* Analytics */
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(2rem, 5vw, 4.5rem); margin-top: 1.75rem; }
+.pair h4 + p { margin-top: .4rem; }
+.lower { margin-top: clamp(3.5rem, 6vw, 5rem); padding-top: clamp(2.5rem, 5vw, 3.5rem); border-top: 1px solid var(--line); }
+details { margin-top: 1.75rem; }
+summary { cursor: pointer; font-weight: 700; color: var(--ink); padding-block: .5rem; width: fit-content; }
+
+/* Certifications */
+.certs { background: var(--tint); }
+.certs .work { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.list li { display: flex; justify-content: space-between; align-items: baseline; gap: 1.5rem; padding-block: .7rem; border-top: 1px solid color-mix(in srgb, var(--ink) 16%, transparent); }
+.list li:first-child { border-top: 0; padding-top: 0; }
+.list small { font-size: .9375rem; color: var(--muted); white-space: nowrap; }
+.list .was { display: block; white-space: normal; }
+.certs h3 { margin-bottom: 1.1rem; }
+
+/* Skills, education */
+.skills { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 1.5rem clamp(2rem, 5vw, 4.5rem); }
+.skills dt { font-weight: 800; color: var(--ink); font-size: 1.1875rem; line-height: 1.4; }
+.skills dd { max-width: 46rem; }
+.school { margin-top: .75rem; }
+.school + .school { margin-top: 1.5rem; }
+.school span { color: var(--muted); }
+
+/* Contact */
+.contact { background: var(--sky); color: var(--on-sky); padding-bottom: 2rem; }
+.contact h2 { color: inherit; margin-bottom: .75rem; }
+.contact a { color: inherit; text-decoration-color: currentColor; }
+.mail { display: inline-block; margin-top: .75rem; padding-block: .5rem; font-size: clamp(1.35rem, .7rem + 3.1vw, 3rem); font-weight: 300; letter-spacing: -.025em; line-height: 1.2; overflow-wrap: anywhere; }
+.ways { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin-top: 1.5rem; font-weight: 700; }
+.ways a { display: inline-block; padding-block: .5rem; }
+.foot { margin-top: clamp(3rem, 6vw, 5rem); font-size: .9375rem; }
+
+/* Smaller screens */
+@media (max-width: 59.99rem) {
+  .bar .wrap { gap: 1rem; }
+  .hero h1 { font-size: min(5.6rem, (100vw - 15rem) / 8.1); }
+  .hero .wrap { column-gap: 1.5rem; }
+  .portrait { width: 11rem; }
+  .badges { gap: .5rem; }
+  .badges img { width: 4rem; height: 4rem; }
+  .job, .work, .certs .work, .skills { grid-template-columns: minmax(0, 1fr); }
+  .skills { gap: .25rem; }
+  .skills dd + dt { margin-top: 1.25rem; }
+}
+@media (max-width: 47.99rem) {
+  html:not(.js) .bar { position: static; }
+  .js .menu { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: 0 .75rem; border: 0; border-radius: .5rem; background: none; box-shadow: inset 0 0 0 2px currentColor; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+  #theme { order: 0; }
+  .bar .wrap { gap: .5rem; flex-wrap: wrap; padding-block: .25rem; }
+  .nav { flex-basis: 100%; flex-direction: column; gap: 0; padding-bottom: .75rem; }
+  .js .nav { display: none; }
+  .js .nav.open { display: flex; }
+  .nav a { padding: .7rem 0; font-size: 1.125rem; border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); row-gap: 1.25rem; }
+  .hero h1 { font-size: min(5.6rem, (100vw - 2.5rem) / 8.1); }
+  .portrait { width: 7.5rem; border-width: .3rem; grid-row: 1; }
+  .hero { padding-top: 1rem; }
+  .badges img { width: 4.25rem; height: 4.25rem; }
+  .wins li { grid-template-columns: minmax(0, 1fr); }
+  .fig { display: flex; align-items: baseline; align-items: last baseline; gap: .75rem; }
+  .fig small { margin: 0; }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .seats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .clouds .far { animation: rise 1.1s cubic-bezier(.2, .7, .2, 1) both; }
+  .clouds .near { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .step { animation: arrive .35s ease-out both; animation-delay: calc((var(--i) - 1) * 80ms); }
+  @keyframes rise { from { transform: translateY(28px); } }
+  @keyframes arrive { from { opacity: .001; transform: translateY(8px); } }
+}
+</style>
 </head>
 <body>
-    <div class="progress-bar" id="progressBar"></div>
-    
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
-    <div class="back-to-top" id="backToTop">↑</div>
+<a class="skip" href="#main">Skip to content</a>
 
-    <header>
-        <nav class="container">
-            <div class="logo">Adithya Nambiar</div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
+<header class="bar">
+  <div class="wrap">
+    <a class="home" href="#top">Adithya Nambiar</a>
+    <button class="icon" id="theme" type="button" aria-label="Switch to dark theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path id="theme-icon" d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></svg>
+    </button>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>Adithya Nambiar <span>Salesforce developer</span></h1>
+        <p class="pitch">I move organizations onto Salesforce and automate the work that slows them down.</p>
+        <p class="lead">In August 2026 I launched Salesforce at a childcare nonprofit serving 4,000+ children a day, with custom tools in Apex, Lightning Web Components and Flow. Before that, I spent three years at Accenture building it for one of India’s largest private banks.</p>
+        <p class="actions">
+          <a class="btn" href="documents/Adithya_Nambiar_Resume.pdf" download>Download résumé</a>
+          <a class="btn line" href="mailto:adithyanam23@gmail.com">Email me</a>
+          <a class="plain" href="https://www.linkedin.com/in/adithya-s-nambiar">LinkedIn</a>
+          <a class="plain" href="https://github.com/ADINAM1">GitHub</a>
+        </p>
+        <ul class="badges" aria-label="Salesforce certification badges">
+          <li><img src="images/badges/agentforce-specialist.webp" width="152" height="152" alt="Certified Agentforce Specialist"></li>
+          <li><img src="images/badges/developer-2.webp" width="152" height="152" alt="Certified Platform Developer II"></li>
+          <li><img src="images/badges/developer-1.webp" width="152" height="152" alt="Certified Platform Developer"></li>
+          <li><img src="images/badges/app-builder.webp" width="152" height="152" alt="Certified Platform App Builder"></li>
+          <li><img src="images/badges/administrator.webp" width="152" height="152" alt="Certified Platform Administrator"></li>
+          <li><img src="images/badges/service-cloud.webp" width="152" height="152" alt="Certified Service Cloud Consultant"></li>
+          <li><img src="images/badges/foundations.webp" width="152" height="152" alt="Certified Platform Foundations"></li>
+        </ul>
+        <p class="verify">7x Salesforce Certified. <a href="https://www.salesforce.com/trailblazer/adinam">Verify on Trailblazer</a></p>
+      </div>
+      <img class="portrait" src="images/profile.jpg" width="400" height="400" alt="Portrait of Adithya Nambiar">
+    </div>
+    <svg class="clouds" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g class="far">
+        <circle cx="-10" cy="170" r="95"/><circle cx="130" cy="185" r="85"/><circle cx="265" cy="215" r="70"/>
+        <circle cx="730" cy="225" r="75"/><circle cx="850" cy="185" r="95"/><circle cx="1000" cy="140" r="115"/>
+        <circle cx="1180" cy="125" r="120"/><circle cx="1345" cy="150" r="110"/><circle cx="1470" cy="130" r="95"/>
+      </g>
+      <g class="near">
+        <circle cx="40" cy="225" r="80"/><circle cx="165" cy="235" r="75"/><circle cx="285" cy="258" r="72"/>
+        <circle cx="400" cy="250" r="78"/><circle cx="535" cy="262" r="74"/><circle cx="665" cy="256" r="76"/><circle cx="790" cy="245" r="80"/><circle cx="920" cy="215" r="90"/>
+        <circle cx="1075" cy="200" r="105"/><circle cx="1240" cy="205" r="100"/><circle cx="1385" cy="195" r="95"/>
+        <rect y="212" width="1440" height="60"/>
+      </g>
+    </svg>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div>
+          <h3>Kidango</h3>
+          <p class="role"><b>Junior Salesforce Developer (contract)</b> <span>February 2026 – Present<br>Fremont, CA (remote)</span></p>
+        </div>
+        <div>
+          <p class="intro">Kidango cares for 4,000+ children a day at 50+ centers in five counties. I work directly with the CIO and Director of IT, turning daily operations and California regulations into working Salesforce.</p>
+          <ul class="wins">
+            <li>
+              <p class="fig">Aug 2026 <small>live in production</small></p>
+              <div>
+                <h4>Moved Kidango from CenterTrack to Salesforce</h4>
+                <p>Delivered the migration on the Nonprofit Success Pack, with custom solutions for an organization of 500+ staff.</p>
+              </div>
+            </li>
+            <li>
+              <p class="fig">~93% <small>less time to prepare each form</small></p>
+              <div>
+                <h4>Automated Notice of Action forms</h4>
+                <p>Salesforce now generates these PDFs for the California Department of Education and Department of Social Services. It used to be a fully manual process.</p>
+                <p class="with">Apex, Visualforce, Lightning Web Components, Flow</p>
+              </div>
+            </li>
+            <li>
+              <p class="fig">30+ <small>reports and dashboards</small></p>
+              <div>
+                <h4>Rebuilt reporting for Finance and Enrollment</h4>
+                <p>Recreated the CenterTrack reports natively, then built a custom Lightning tab with PDF export for the outputs native reporting can’t handle.</p>
+              </div>
+            </li>
+            <li>
+              <p class="fig">150+ <small>production deployments, zero rollbacks</small></p>
+              <div>
+                <h4>Kept releases steady</h4>
+                <p>Resolved Apex test failures and validation rule conflicts along the way, holding org-wide test coverage at 90%.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>Simon Vision Consulting</h3>
+          <p class="role"><b>Consultant</b> <span>October 2024 – April 2025<br>Rochester, NY</span></p>
+        </div>
+        <ul class="points">
+          <li>Built Power BI dashboards over 2,000+ survey responses to show a New York City nonprofit where its services fell short.</li>
+          <li>Developed pricing strategies and performance metrics for Odinma LLC, an apartment rental business.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>Accenture</h3>
+          <p class="role"><b>Salesforce Application Development Analyst</b> <span>May 2021 – October 2022</span></p>
+          <p class="role"><b>Salesforce Application Development Associate</b> <span>July 2019 – May 2021<br>Mumbai, India</span></p>
+        </div>
+        <div>
+          <p class="intro">Worked onsite on a major Indian private bank’s move from CRMNext to Salesforce. The first release went live in March 2020, covering 26M accounts and 27,000+ employees.</p>
+          <ul class="points">
+            <li>Led a team of five building Salesforce applications, and managed 100+ features and enhancements for 7.3M bank customers.</li>
+            <li>Launched video KYC in Salesforce, which cut customer onboarding time by 25%.</li>
+            <li>Led 100+ production deployments for a team of 20, using DevOps to save 30% of the time.</li>
+            <li>Trained 50+ end users on newly released features.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <h3>Agentforce Account Assistant</h3>
+      <p>An AI agent that looks up accounts, updates them and logs follow-ups for sales reps. The model only chooses which action to call. Apex, Flow and the platform enforce the rules, so they hold however a request is worded.</p>
+
+      <div class="trace">
+        <fieldset class="ask">
+          <legend>Pick a request to see who handles each step</legend>
+          <div class="chips">
+            <div><input type="radio" name="request" id="r1" checked><label for="r1">“Set this account’s revenue to $150 million”</label></div>
+            <div><input type="radio" name="request" id="r2"><label for="r2">“Set Initech’s rating to Hot”</label></div>
+            <div><input type="radio" name="request" id="r3"><label for="r3">“Which Hot accounts are in Finance?”</label></div>
+            <div><input type="radio" name="request" id="r4"><label for="r4">“Log a follow-up on Acme to send pricing next Friday”</label></div>
+          </div>
+        </fieldset>
+
+        <div class="flows">
+          <div class="lanes" aria-hidden="true"><span>Agent</span><span>Apex</span><span>Flow</span><span>People</span></div>
+          <ol class="flow" id="f1" style="--n:6">
+            <li class="step agent" style="--i:1"><b>Agent</b> Uses the account open on the rep’s screen.</li>
+            <li class="step person" style="--i:2"><b>People</b> The rep accepts a confirmation card.</li>
+            <li class="step apex" style="--i:3"><b>Apex</b> Sees a figure over $100M, so logs it as pending.</li>
+            <li class="step agent" style="--i:4"><b>Agent</b> Says who it went to, and that it isn’t applied yet.</li>
+            <li class="step person" style="--i:5"><b>People</b> The rep’s manager approves the change.</li>
+            <li class="step apex" style="--i:6"><b>Apex</b> A trigger updates the account and the log.</li>
+          </ol>
+          <ol class="flow" id="f2" style="--n:5">
+            <li class="step agent" style="--i:1"><b>Agent</b> Needs the exact account, so looks up the name first.</li>
+            <li class="step apex" style="--i:2"><b>Apex</b> Finds Initech. If several accounts match, the agent asks which one.</li>
+            <li class="step person" style="--i:3"><b>People</b> The rep accepts a confirmation card. Nothing changes until then.</li>
+            <li class="step apex" style="--i:4"><b>Apex</b> Checks that Hot is a valid rating, then saves the change and its log entry together.</li>
+            <li class="step agent" style="--i:5"><b>Agent</b> Tells the rep what changed.</li>
+          </ol>
+          <ol class="flow" id="f3" style="--n:3">
+            <li class="step agent" style="--i:1"><b>Agent</b> Turns the question into filters and calls the lookup.</li>
+            <li class="step apex" style="--i:2"><b>Apex</b> Searches by rating and industry, returning only accounts the rep can access.</li>
+            <li class="step agent" style="--i:3"><b>Agent</b> Answers with a short list. Nothing has changed.</li>
+          </ol>
+          <ol class="flow" id="f4" style="--n:4">
+            <li class="step agent" style="--i:1"><b>Agent</b> Turns “next Friday” into a date and looks up the account.</li>
+            <li class="step apex" style="--i:2"><b>Apex</b> Finds Acme.</li>
+            <li class="step flowt" style="--i:3"><b>Flow</b> Creates the task. No confirmation: it’s low risk and easy to undo.</li>
+            <li class="step agent" style="--i:4"><b>Agent</b> Confirms the due date.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="after">
+        <p>The $100M approval rule lives in Apex, not in the prompt, so it also covers other agents, Flows and API calls that use the action. Covered by 33 Apex tests and 7 agent test cases.</p>
+        <a class="btn" href="https://github.com/ADINAM1/agentforce-account-assistant">View the agent’s code</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="more-projects">
+    <div class="wrap">
+      <div class="work">
+        <div>
+          <h3>Enrollment waitlist manager</h3>
+          <p>When a childcare program is full, new families join a waitlist. When a seat opens, the first family in line gets a time-limited offer. If they don’t take it, the offer moves on by itself.</p>
+          <ul class="points">
+            <li>The Lightning component, triggers and Agentforce actions share one Apex service, so the agent can’t break a rule the screen enforces.</li>
+            <li>Locking the program record stops two coordinators from giving away the last seat twice.</li>
+            <li>Refilling seats takes three queries and one update, however many programs change at once.</li>
+            <li>Covered by 18 Apex tests.</li>
+          </ul>
+          <a class="btn" href="https://github.com/ADINAM1/-Salesforce-Side-Projects/tree/HEAD/enrollment-portfolio">View the waitlist code</a>
+        </div>
+        <div>
+          <div class="board" id="board">
+            <header><h4>Infant Care, 4 seats</h4><button type="button" class="reset" data-move="reset">Start over</button></header>
+            <ul class="seats" id="seats">
+              <li><b>Olivia Reed</b><span>Enrolled</span></li>
+              <li><b>James Park</b><span>Enrolled</span></li>
+              <li><b>Ava Johnson</b><span>Enrolled</span></li>
+              <li class="offered"><b>Maria Lopez</b><span>Offered, 48 hours to reply</span></li>
             </ul>
-        </nav>
-    </header>
-
-    <section class="hero">
-        <div class="container">
-            <h1>Adithya Nambiar</h1>
-            <p class="subtitle">MS Business Analytics '25 | Data Analyst | Business Analyst | Consultant</p>
-            <p>Data-driven professional with expertise in Analytics, AI/ML, Salesforce solutions, and Strategic Consulting. Passionate about leveraging advanced analytics, deep learning, Python, SQL, and Tableau to transform complex challenges into impactful business outcomes through cutting-edge machine learning solutions.</p>
-            <div class="cta-buttons">
-                <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                <a href="documents/Adithya_Nambiar_Resume.pdf" download class="btn btn-download">📥 Download Resume</a>
-                <a href="https://www.linkedin.com/in/adithya-s-nambiar" target="_blank" class="btn btn-secondary">View LinkedIn</a>
+            <div class="queue">
+              <h4>Waitlist</h4>
+              <ol id="queue"><li>Hana Sato</li><li>Leo Novak</li></ol>
             </div>
-        </div>
-    </section>
-
-    <section id="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="profile-image">
-                    <img src="images/profile.jpg" alt="Adithya Nambiar - Data Analyst and AI/ML Professional">
-                </div>
-                <div class="about-text">
-                    <h3>Data Analyst & AI/ML Enthusiast</h3>
-                    <p>Currently pursuing an MS in Business Analytics at Simon Business School, University of Rochester (expected December 2025). I bring deep expertise gained from leading impactful projects at Accenture that benefited millions of customers, combined with advanced coursework in machine learning, AI & deep learning, and predictive analytics.</p>
-                    <p>My experience spans data analytics, Salesforce development (7x certified), and strategic consulting. Through my graduate program, I've developed hands-on expertise in building machine learning solutions using TensorFlow and PyTorch, including CNNs for computer vision and Transformers for NLP. I leverage Python, R, SQL, and visualization tools like Tableau and Power BI to uncover insights and drive data-informed decision-making across business and technical domains.</p>
-                    <p>Beyond work, I enjoy reading thought-provoking books, listening to podcasts, playing chess, and training in Taekwondo where I hold a black belt. I'm also passionate about cars and automotive design.</p>
-                    
-                    <div class="stats">
-                        <div class="stat-item">
-                            <div class="stat-number">3+</div>
-                            <div class="stat-label">Years Experience</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number">7</div>
-                            <div class="stat-label">Salesforce Certs</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number">7.3M+</div>
-                            <div class="stat-label">Users Impacted</div>
-                        </div>
-                    </div>
-                </div>
+            <p class="log" id="log" role="status">Mateo Garcia withdrew, so the seat was offered to Maria Lopez, who was first in line.</p>
+            <div class="moves">
+              <button type="button" data-move="accept">Accept the offer</button>
+              <button type="button" data-move="expire">Let the offer expire</button>
+              <button type="button" data-move="withdraw">Withdraw a family</button>
             </div>
+          </div>
+          <p class="note">A small simulation of the project’s rules, using its made-up sample families.</p>
         </div>
-    </section>
+      </div>
 
-    <section id="projects">
-        <div class="container">
-            <div class="projects-grid">
-                <!-- 1. Salesforce Banking Transformation -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>⚡ Salesforce Banking Transformation</h3>
-                        <div class="project-type">Enterprise Project | Accenture</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Led complete CRM migration from CRMNext to Salesforce for one of India's largest private banks, impacting millions of customers and thousands of employees.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">Salesforce</span>
-                            <span class="project-tag">Enterprise Architecture</span>
-                            <span class="project-tag">DevOps</span>
-                            <span class="project-tag">Integration</span>
-                            <span class="project-tag">Change Management</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Successfully migrated 26M customer accounts to Salesforce</li>
-                                <li>Implemented 100+ automated workflows and integrations</li>
-                                <li>Reduced customer onboarding time by 25% through KYC automation</li>
-                                <li>Managed 100+ production deployments with 30% time savings</li>
-                                <li>Awarded Accenture All-Star Award for project excellence</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 2. ML-Based HELOC Credit Decisioning System -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>💳 ML-Based HELOC Credit Decisioning System</h3>
-                        <div class="project-type">Machine Learning Project | Credit Risk Assessment</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Built an ML-powered credit decisioning system that automates HELOC application assessment with advanced feature engineering, achieving 94.06% precision and 99.40% specificity using XGBoost and Azure AutoML.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">Python</span>
-                            <span class="project-tag">XGBoost</span>
-                            <span class="project-tag">scikit-learn</span>
-                            <span class="project-tag">Azure AutoML</span>
-                            <span class="project-tag">Streamlit</span>
-                            <span class="project-tag">SMOTE</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Achieved 94.06% precision and 99.40% specificity with AUC of 0.8041</li>
-                                <li>Engineered XGBoostClassifier with hyperparameter tuning (Max Depth=9, 100 trees)</li>
-                                <li>Applied SMOTE and RandomizedSearchCV for model optimization</li>
-                                <li>Built interactive Streamlit web app with batch processing and PDF report generation</li>
-                                <li>Leveraged Azure AutoML to benchmark ensemble methods (logistic regression, random forests)</li>
-                                <li>Implemented customizable rejection thresholds and threshold sensitivity analysis</li>
-                            </ul>
-                        </div>
-                        <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--bg-color);">
-                            <a href="https://github.com/ritwikagrawal1228/HELOC-Assessment-ML-Streamlit" target="_blank" style="color: var(--primary-color); text-decoration: none; margin-right: 1.5rem;">
-                                🔗 GitHub Repository
-                            </a>
-                            <a href="https://lnkd.in/d6dbJ_2s" target="_blank" style="color: var(--primary-color); text-decoration: none;">
-                                📄 Project Details
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 3. USC Builds Supply Chain Optimization -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>🏗️ USC Builds Supply Chain Optimization</h3>
-                        <div class="project-type">Capstone Project | Simon Business School</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Comprehensive supply chain analysis for USC Builds construction company, analyzing $33+ million in procurement spend across 11,000+ purchase orders to identify cost-saving opportunities.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">Python</span>
-                            <span class="project-tag">SQL</span>
-                            <span class="project-tag">Tableau</span>
-                            <span class="project-tag">Power BI</span>
-                            <span class="project-tag">Data Analysis</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Identified $840K-$1.8M in annual cost savings opportunities</li>
-                                <li>Analyzed extreme pricing variances (up to 5,650% for identical items)</li>
-                                <li>Developed vendor management and pricing standardization strategies</li>
-                                <li>Created executive dashboards for inventory optimization</li>
-                                <li>Presented findings to client leadership and stakeholders</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 4. Deep Learning Image Classification using CNN -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>🤖 Deep Learning Image Classification using CNN</h3>
-                        <div class="project-type">Machine Learning Project | TensorFlow</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Built and trained a CNN-based image classification model using TensorFlow and Keras on the CelebA dataset with advanced regularization and optimization techniques.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">TensorFlow</span>
-                            <span class="project-tag">Keras</span>
-                            <span class="project-tag">Python</span>
-                            <span class="project-tag">CNNs</span>
-                            <span class="project-tag">Computer Vision</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Processed and trained on 10K+ facial images using optimized tf.data pipelines</li>
-                                <li>Applied dropout (30-50%), L2 regularization, and learning-rate scheduling</li>
-                                <li>Achieved 70-85% validation accuracy through architectural tuning</li>
-                                <li>Reduced training instability using callback-based optimization techniques</li>
-                                <li>Implemented efficient batching and prefetching for faster training</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 5. Facial Smile Detection using Deep Learning -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>😊 Facial Smile Detection using Deep Learning</h3>
-                        <div class="project-type">Computer Vision Project | TensorFlow</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Developed a binary facial expression classifier to detect smiles from aligned face images using convolutional neural networks.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">TensorFlow</span>
-                            <span class="project-tag">Keras</span>
-                            <span class="project-tag">Python</span>
-                            <span class="project-tag">CNNs</span>
-                            <span class="project-tag">Binary Classification</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Trained CNN on thousands of labeled face images for smile detection</li>
-                                <li>Designed convolutional layers to learn discriminative facial features</li>
-                                <li>Achieved 75-85% validation accuracy on unseen images</li>
-                                <li>Used dropout and early stopping to prevent overfitting</li>
-                                <li>Optimized model for real-time facial expression recognition</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 6. AI-Enhanced Employee Engagement -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>📊 AI-Enhanced Employee Engagement</h3>
-                        <div class="project-type">Analytics Project | Nexus Logistics</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Evaluated training effectiveness across 11 courses, analyzing proficiency improvements across 13 regional centers using Python and R statistical analysis.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">Python</span>
-                            <span class="project-tag">R</span>
-                            <span class="project-tag">Statistical Analysis</span>
-                            <span class="project-tag">Data Visualization</span>
-                            <span class="project-tag">Training Analytics</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Identified optimal course sequences for skill development</li>
-                                <li>Demonstrated in-person training superiority for skill-intensive courses</li>
-                                <li>Analyzed 2019-2023 performance trends across regional centers</li>
-                                <li>Provided data-driven recommendations for training program optimization</li>
-                                <li>Evaluated training ROI and employee proficiency improvements</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 7. Neural Machine Translation: English → Spanish -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>🌐 Neural Machine Translation: English → Spanish</h3>
-                        <div class="project-type">NLP Project | Transformer & RNN</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Built an end-to-end English-to-Spanish neural machine translation system, comparing GRU-based seq2seq and Transformer architectures on 50K+ sentence pairs.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">TensorFlow</span>
-                            <span class="project-tag">Transformers</span>
-                            <span class="project-tag">RNNs</span>
-                            <span class="project-tag">NLP</span>
-                            <span class="project-tag">Seq2Seq</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Trained on 50K+ bilingual sentence pairs from real-world dataset</li>
-                                <li>Improved translation accuracy from 60% (RNN) to 69-70% (Transformer)</li>
-                                <li>Implemented custom positional embeddings and multi-head attention</li>
-                                <li>Applied masked loss and greedy decoding for translation generation</li>
-                                <li>Compared architectural performance of GRU vs Transformer models</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 8. Odinma LLC Operations Optimization -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>🏠 Odinma LLC Operations Optimization</h3>
-                        <div class="project-type">Consulting Project | Simon Vision Consulting</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Developed optimized strategies and operational efficiency improvements for a residential apartment rental business, enhancing brand identity and revenue forecasting.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">Revenue Forecasting</span>
-                            <span class="project-tag">Market Analysis</span>
-                            <span class="project-tag">KPI Development</span>
-                            <span class="project-tag">Strategy</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Created dynamic models based on market conditions</li>
-                                <li>Developed comprehensive performance metrics framework</li>
-                                <li>Improved revenue forecasting accuracy by 20%</li>
-                                <li>Aligned marketing and operations KPIs across teams</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 9. NYC NGO Community Assessment -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>🏘️ NYC NGO Community Assessment</h3>
-                        <div class="project-type">Consulting Project | Simon Vision Consulting</div>
-                    </div>
-                    <div class="project-content">
-                        <p>Strategic planning and community needs assessment for an NGO serving the Chelsea neighborhood in New York City, analyzing community feedback and service delivery gaps.</p>
-                        
-                        <div class="project-tags">
-                            <span class="project-tag">Power BI</span>
-                            <span class="project-tag">Survey Analysis</span>
-                            <span class="project-tag">Strategic Planning</span>
-                            <span class="project-tag">Stakeholder Engagement</span>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Analyzed 2,000+ survey responses to identify service gaps</li>
-                                <li>Created interactive Power BI dashboards for stakeholders</li>
-                                <li>Developed strategic recommendations for service expansion</li>
-                                <li>Improved community engagement metrics by 30%</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-    <section id="experience">
-        <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Data Consultant</h3>
-                        <div class="company">Simon Vision Consulting</div>
-                        <div class="date">January 2025 - April 2025 | Rochester, NY</div>
-                        <ul>
-                            <li>Developed optimized strategies and enhanced brand identity for Odinma LLC residential apartment rental business</li>
-                            <li>Created comprehensive performance metrics and revenue forecasting models</li>
-                            <li>Partnered with cross-functional teams to align marketing and operations KPIs</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Data Consultant</h3>
-                        <div class="company">Simon Vision Consulting</div>
-                        <div class="date">October 2024 - December 2024 | Rochester, NY</div>
-                        <ul>
-                            <li>Conducted strategic planning and community needs assessment for NYC NGO serving Chelsea neighborhood</li>
-                            <li>Analyzed 2,000+ survey responses using Power BI dashboards to identify service gaps</li>
-                            <li>Delivered actionable insights to improve service delivery and community engagement</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Application Development Analyst</h3>
-                        <div class="company">Accenture</div>
-                        <div class="date">May 2021 - October 2022 | Mumbai, India</div>
-                        <ul>
-                            <li>Led team of 5 to design and optimize Salesforce applications for banking client with $4.5B+ revenue</li>
-                            <li>Managed deployment of 100+ functionalities benefiting 7.3M+ customers and 26M accounts</li>
-                            <li>Reduced customer onboarding time by 25% through KYC video automation in Salesforce</li>
-                            <li>Awarded Accenture All-Star Award FY22 for exceptional performance</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Application Development Associate</h3>
-                        <div class="company">Accenture</div>
-                        <div class="date">July 2019 - May 2021 | Mumbai, India</div>
-                        <ul>
-                            <li>Facilitated CRMNext to Salesforce transition for one of India's largest private banks</li>
-                            <li>Collaborated with cross-functional teams to release first iteration to production, impacting 26M accounts</li>
-                            <li>Led 100+ production deployments using DevOps, achieving 30% time savings</li>
-                            <li>Awarded Accenture All Star Award FY21</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+      <div class="lower">
+        <h3>Analytics and machine learning</h3>
+        <div class="pair">
+          <div>
+            <h4>USC Builds supply chain</h4>
+            <p>My master’s capstone. I analyzed $33M+ of construction purchasing across 11,000+ orders and identified $840K to $1.8M a year in possible savings.</p>
+            <p class="with">Python, SQL, Tableau, Power BI</p>
+          </div>
+          <div>
+            <h4>Home equity credit decisions</h4>
+            <p>An XGBoost model that flags high-risk credit line applications with 94% precision, in a Streamlit app that scores them in batches. <a href="https://github.com/ritwikagrawal1228/HELOC-Assessment-ML-Streamlit">Code on Ritwik Agrawal’s GitHub</a></p>
+            <p class="with">Python, scikit-learn, Azure AutoML, Streamlit</p>
+          </div>
         </div>
-    </section>
+        <details>
+          <summary>More coursework</summary>
+          <ul class="points">
+            <li>English to Spanish translation, where a Transformer reached 69–70% accuracy against 60% for a recurrent network.</li>
+            <li>Image classification and smile detection on face photos with convolutional networks in TensorFlow.</li>
+            <li>Training effectiveness for Nexus Logistics across 11 courses and 13 regional centers, in Python and R.</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </section>
 
-    <section id="education">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="education-grid">
-                <div class="education-card">
-                    <h3>Master of Science in Business Analytics</h3>
-                    <div class="school">Simon Business School, University of Rochester</div>
-                    <div class="date">July 2024 - December 2025</div>
-                    <ul>
-                        <li>STEM-Certified Program</li>
-                        <li>Merit Scholarship Recipient</li>
-                        <li>Coursework: Machine Learning, AI & Deep Learning, Python Programming, Data Visualization</li>
-                    </ul>
-                </div>
-
-                <div class="education-card">
-                    <h3>Bachelor of Technology in Electronics Engineering</h3>
-                    <div class="school">KJ Somaiya College of Engineering</div>
-                    <div class="date">May 2015 - May 2019</div>
-                    <ul>
-                        <li>First Class Division</li>
-                        <li>Grade Point 10/10 in Final Year Project</li>
-                        <li>Project: 3D Printed Robotic Arm Using IoT</li>
-                    </ul>
-                </div>
-            </div>
+  <section class="certs" id="certifications">
+    <div class="wrap">
+      <h2>Certifications and awards</h2>
+      <div class="work">
+        <div>
+          <h3>Salesforce Certified</h3>
+          <ul class="list">
+            <li><span>Agentforce Specialist</span> <small>May 2025</small></li>
+            <li><span>Platform Foundations</span> <small>July 2023</small></li>
+            <li><span>Agentforce Service Consultant <small class="was">formerly Service Cloud Consultant</small></span> <small>July 2022</small></li>
+            <li><span>Platform Developer II</span> <small>June 2022</small></li>
+            <li><span>Platform App Builder</span> <small>October 2021</small></li>
+            <li><span>Platform Developer <small class="was">formerly Platform Developer I</small></span> <small>June 2021</small></li>
+            <li><span>Platform Administrator</span> <small>October 2020</small></li>
+          </ul>
         </div>
-    </section>
-
-    <section id="skills">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>📊 Analytics & Visualization</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">R</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">Tableau</span>
-                        <span class="skill-tag">Power BI</span>
-                        <span class="skill-tag">Excel</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>☁️ Salesforce Platform</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Apex</span>
-                        <span class="skill-tag">SOQL</span>
-                        <span class="skill-tag">Lightning</span>
-                        <span class="skill-tag">Service Cloud</span>
-                        <span class="skill-tag">Integration</span>
-                        <span class="skill-tag">Admin</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>💻 Development</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">HTML/CSS</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">VS Code</span>
-                        <span class="skill-tag">Cursor</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>🤖 Machine Learning</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">TensorFlow</span>
-                        <span class="skill-tag">PyTorch</span>
-                        <span class="skill-tag">Azure ML</span>
-                        <span class="skill-tag">Scikit-learn</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>🔧 DevOps</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Azure DevOps</span>
-                        <span class="skill-tag">Jenkins</span>
-                        <span class="skill-tag">Bitbucket</span>
-                        <span class="skill-tag">JIRA</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>🌐 Languages</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">English</span>
-                        <span class="skill-tag">Hindi</span>
-                        <span class="skill-tag">Malayalam</span>
-                    </div>
-                </div>
-            </div>
+        <div>
+          <h3>Awards and Trailhead</h3>
+          <ul class="list">
+            <li><span>Accenture All-Star Award</span> <small>FY21 and FY22</small></li>
+            <li><span>Agentblazer Champion</span> <small>2025</small></li>
+            <li><span>Five Star Ranger</span> <small>540+ badges</small></li>
+            <li><span>Superbadges</span> <small>22 earned</small></li>
+          </ul>
+          <a class="btn" href="https://www.salesforce.com/trailblazer/adinam">Verify on Trailblazer</a>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <section id="certifications">
-        <div class="container">
-            <h2 class="section-title">Certifications & Awards</h2>
-            <div class="cert-grid">
-                <div class="cert-badge">
-                    <div class="icon">🏆</div>
-                    <h4>Agentforce Specialist</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">💻</div>
-                    <h4>Platform Developer II</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">⚡</div>
-                    <h4>Platform Developer I</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">🛠️</div>
-                    <h4>Platform App Builder</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">☁️</div>
-                    <h4>Service Cloud Consultant</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">👨‍💼</div>
-                    <h4>Platform Administrator</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">📚</div>
-                    <h4>Platform Foundations</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">⭐</div>
-                    <h4>Five Star Ranger</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">🎖️</div>
-                    <h4>All Star Award FY22</h4>
-                </div>
-                <div class="cert-badge">
-                    <div class="icon">🎖️</div>
-                    <h4>All Star Award FY21</h4>
-                </div>
-            </div>
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Salesforce development</dt>
+        <dd>Apex classes and triggers, batch, queueable and scheduled Apex, SOQL, SOSL, Lightning Web Components, Aura, Visualforce, test classes, REST and SOAP integrations, named credentials, platform events, governor limits</dd>
+        <dt>Salesforce platform</dt>
+        <dd>Agentforce and Agent Script, Flow, Nonprofit Success Pack, Service Cloud, Financial Services Cloud, approval processes, validation rules, profiles, permission sets, sharing rules, custom objects and metadata, reports and dashboards</dd>
+        <dt>DevOps and data</dt>
+        <dd>Salesforce DX and CLI, Azure DevOps, Jenkins, Git, GitHub, Bitbucket, ANT Migration Tool, change sets, Data Loader, Workbench, Data Import Wizard</dd>
+        <dt>Analytics and tools</dt>
+        <dd>Python, R, SQL, Tableau, Power BI, TensorFlow, PyTorch, scikit-learn, JavaScript, HTML, CSS, Jira, Zendesk, VS Code, Cursor, Claude</dd>
+      </dl>
+
+      <div class="lower pair" id="about">
+        <div id="education">
+          <h3>Education</h3>
+          <p class="school"><b>MS in Business Analytics</b><br>Simon Business School, University of Rochester<br><span>July 2024 – December 2025. STEM program, merit scholarship.</span></p>
+          <p class="school"><b>B.Tech in Electronics Engineering</b><br>KJ Somaiya College of Engineering, Mumbai<br><span>May 2015 – May 2019. First class, 10/10 for a 3D-printed robotic arm.</span></p>
         </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <p>I'm currently seeking opportunities as a Data Analyst, Business Analyst, or Consultant. Let's connect and explore how I can contribute to your organization!</p>
-                
-                <div class="contact-links">
-                    <a href="/cdn-cgi/l/email-protection#c6a7a8a7aba4afa7f586b5afaba9a8e8b4a9a5aea3b5b2a3b4e8a3a2b3" class="contact-link">
-                        <div class="icon">✉️</div>
-                        <span>Email</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/adithya-s-nambiar" target="_blank" class="contact-link">
-                        <div class="icon">💼</div>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="https://trailblazer.me/id/adinam" target="_blank" class="contact-link">
-                        <div class="icon">☁️</div>
-                        <span>Trailblazer</span>
-                    </a>
-                    <a href="tel:+15854156441" class="contact-link">
-                        <div class="icon">📱</div>
-                        <span>Phone</span>
-                    </a>
-                </div>
-            </div>
+        <div>
+          <h3>Outside work</h3>
+          <p class="school">I hold a black belt in Taekwondo from the Pil Sung Taekwondo Academy in South Korea. I also play chess, read, listen to podcasts and follow cars and automotive design.</p>
+          <p class="school">I speak English, Hindi and Malayalam.</p>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Adithya Nambiar. All rights reserved.</p>
-            <p>Rochester, New York | Data Analyst | Business Analyst | Consultant</p>
-        </div>
-    </footer>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>Email me about Salesforce roles and projects.</p>
+      <a class="mail" href="mailto:adithyanam23@gmail.com">adithyanam23@gmail.com</a>
+      <p class="ways">
+        <a href="https://www.linkedin.com/in/adithya-s-nambiar">LinkedIn</a>
+        <a href="https://github.com/ADINAM1">GitHub</a>
+        <a href="https://www.salesforce.com/trailblazer/adinam">Trailblazer</a>
+        <a href="tel:+15854156441">(585) 415-6441</a>
+      </p>
+      <footer class="foot">
+        <p>© 2026 Adithya Nambiar, Rochester, New York. Salesforce and its certification badges are trademarks of Salesforce, Inc.</p>
+      </footer>
+    </div>
+  </section>
+</main>
 
+<script>
+{
+  const root = document.documentElement;
+  const $ = id => document.getElementById(id);
 
-    <script>
-        // Google Analytics Event Tracking
-        function trackEvent(category, action, label) {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', action, {
-                    'event_category': category,
-                    'event_label': label
-                });
-            }
-        }
+  // Theme: follow the system until the visitor chooses.
+  const system = matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => (root.dataset.theme || (system.matches ? 'dark' : 'light')) === 'dark';
+  const MOON = 'M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z';
+  const SUN = 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400';
+  const showTheme = () => {
+    $('theme-icon').setAttribute('d', isDark() ? SUN : MOON);
+    $('theme').setAttribute('aria-label', `Switch to ${isDark() ? 'light' : 'dark'} theme`);
+  };
+  $('theme').addEventListener('click', () => {
+    root.dataset.theme = isDark() ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    showTheme();
+  });
+  system.addEventListener('change', showTheme);
+  showTheme();
 
-        // Initialize everything when DOM is ready
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initializePortfolio);
-        } else {
-            initializePortfolio();
-        }
+  // Phone menu
+  const setMenu = open => {
+    $('nav').classList.toggle('open', open);
+    $('menu').setAttribute('aria-expanded', open);
+    $('menu').textContent = open ? 'Close' : 'Menu';
+  };
+  $('menu').addEventListener('click', () => setMenu(!$('nav').classList.contains('open')));
+  $('nav').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && $('nav').classList.contains('open')) { setMenu(false); $('menu').focus(); }
+  });
 
-        function initializePortfolio() {
-            // Scroll Progress Bar
-            window.addEventListener('scroll', () => {
-                const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-                const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-                const scrolled = (winScroll / height) * 100;
-                const progressBar = document.getElementById('progressBar');
-                if (progressBar) progressBar.style.width = scrolled + '%';
-            });
+  // Agentforce flow: connect the visible steps on wide screens.
+  const NS = 'http://www.w3.org/2000/svg';
+  const drawWires = () => {
+    document.querySelectorAll('.wires').forEach(w => w.remove());
+    const flow = [...document.querySelectorAll('.flow')].find(f => f.offsetParent);
+    if (!flow || !matchMedia('(min-width: 60rem)').matches) return;
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('class', 'wires');
+    svg.setAttribute('aria-hidden', 'true');
+    const steps = [...flow.querySelectorAll('.step')];
+    steps.slice(1).forEach((to, i) => {
+      const from = steps[i];
+      const x1 = from.offsetLeft + from.offsetWidth, y1 = from.offsetTop + from.offsetHeight / 2;
+      const x2 = to.offsetLeft, y2 = to.offsetTop + to.offsetHeight / 2;
+      const mid = x2 - 18, r = Math.min(8, Math.abs(y2 - y1) / 2), down = y2 > y1 ? 1 : -1;
+      const line = document.createElementNS(NS, 'path');
+      line.setAttribute('d', Math.abs(y2 - y1) < 2
+        ? `M${x1} ${y1}H${x2 - 7}`
+        : `M${x1} ${y1}H${mid - r}Q${mid} ${y1} ${mid} ${y1 + r * down}V${y2 - r * down}Q${mid} ${y2} ${mid + r} ${y2}H${x2 - 7}`);
+      const tip = document.createElementNS(NS, 'path');
+      tip.setAttribute('class', 'tip');
+      tip.setAttribute('d', `M${x2 - 1} ${y2}l-9 -5.500v11z`);
+      svg.append(line, tip);
+    });
+    flow.append(svg);
+  };
+  document.querySelectorAll('[name="request"]').forEach(r => r.addEventListener('change', drawWires));
+  addEventListener('resize', drawWires);
+  drawWires();
+  if (document.fonts) document.fonts.ready.then(drawWires);
 
-            // Theme Toggle
-            const themeToggle = document.getElementById('themeToggle');
-            if (themeToggle) {
-                const htmlElement = document.documentElement;
-                const currentTheme = localStorage.getItem('theme') || 'light';
-                htmlElement.setAttribute('data-theme', currentTheme);
-                themeToggle.textContent = currentTheme === 'dark' ? '☀️' : '🌙';
-
-                themeToggle.addEventListener('click', function() {
-                    const theme = htmlElement.getAttribute('data-theme');
-                    const newTheme = theme === 'light' ? 'dark' : 'light';
-                    htmlElement.setAttribute('data-theme', newTheme);
-                    localStorage.setItem('theme', newTheme);
-                    themeToggle.textContent = newTheme === 'dark' ? '☀️' : '🌙';
-                    trackEvent('UI', 'theme_toggle', newTheme);
-                });
-            }
-
-            // Back to Top Button
-            const backToTop = document.getElementById('backToTop');
-            if (backToTop) {
-                window.addEventListener('scroll', () => {
-                    if (window.pageYOffset > 300) {
-                        backToTop.classList.add('visible');
-                    } else {
-                        backToTop.classList.remove('visible');
-                    }
-                });
-
-                backToTop.addEventListener('click', () => {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                    trackEvent('Navigation', 'back_to_top', 'Button Click');
-                });
-            }
-
-            // Smooth Scrolling
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    const target = document.querySelector(this.getAttribute('href'));
-                    if (target) {
-                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                        trackEvent('Navigation', 'click', this.getAttribute('href'));
-                    }
-                });
-            });
-
-            // Track External Links
-            document.querySelectorAll('a[target="_blank"]').forEach(link => {
-                link.addEventListener('click', function() {
-                    trackEvent('External Link', 'click', this.href);
-                });
-            });
-
-            // Track Resume Download
-            document.querySelectorAll('a[download]').forEach(link => {
-                link.addEventListener('click', function() {
-                    trackEvent('Resume', 'download', 'Resume PDF');
-                });
-            });
-        }
-    </script>
+  // Waitlist simulation: the same moves the project's EnrollmentService allows.
+  const SEATS = 4;
+  const start = () => [
+    ['Olivia Reed', 'Enrolled'], ['James Park', 'Enrolled'], ['Ava Johnson', 'Enrolled'],
+    ['Maria Lopez', 'Offered'], ['Hana Sato', 'Waitlisted'], ['Leo Novak', 'Waitlisted']
+  ].map(([name, status]) => ({ name, status }));
+  let families = start();
+  const first = status => families.find(f => f.status === status);
+  const moves = {
+    accept() { const f = first('Offered'); f.status = 'Enrolled'; return `${f.name} accepted and is now enrolled.`; },
+    expire() { const f = first('Offered'); f.status = 'Expired'; return `${f.name}’s offer expired.${refill()}`; },
+    withdraw() { const f = first('Enrolled'); f.status = 'Withdrawn'; return `${f.name} withdrew.${refill()}`; },
+    reset() { families = start(); return 'Mateo Garcia withdrew, so the seat was offered to Maria Lopez, who was first in line.'; }
+  };
+  const refill = () => {
+    const next = first('Waitlisted');
+    if (!next) return ' Nobody is waiting, so the seat stays open.';
+    next.status = 'Offered';
+    return ` ${next.name}, next in line, now has 48 hours to reply.`;
+  };
+  const item = (cls, ...parts) => {
+    const li = document.createElement('li');
+    if (cls) li.className = cls;
+    parts.forEach(([tag, text]) => { const el = document.createElement(tag); el.textContent = text; li.append(el); });
+    return li;
+  };
+  const showBoard = message => {
+    const held = families.filter(f => f.status === 'Enrolled' || f.status === 'Offered');
+    const seats = held.map(f => item(f.status === 'Offered' ? 'offered' : '', ['b', f.name],
+      ['span', f.status === 'Offered' ? 'Offered, 48 hours to reply' : 'Enrolled']));
+    while (seats.length < SEATS) seats.push(item('open', ['b', 'Open seat'], ['span', 'Nobody waiting']));
+    $('seats').replaceChildren(...seats);
+    const waiting = families.filter(f => f.status === 'Waitlisted').map(f => item('', ['span', f.name]));
+    $('queue').replaceChildren(...(waiting.length ? waiting : [item('none', ['span', 'Nobody waiting'])]));
+    $('log').textContent = message;
+    const button = m => document.querySelector(`[data-move="${m}"]`);
+    button('accept').disabled = button('expire').disabled = !first('Offered');
+    button('withdraw').disabled = !first('Enrolled');
+  };
+  $('board').addEventListener('click', e => {
+    const move = e.target.dataset.move;
+    if (move) showBoard(moves[move]());
+  });
+}
+</script>
 </body>
 </html>
